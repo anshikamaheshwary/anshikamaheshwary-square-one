@@ -1,0 +1,9 @@
+pandas
+numpy
+scikit-learn[- RandomForestRegressor
+                - ExtraTreesRegressor
+                - HistGradientBoostingRegressor
+                - train_test_split
+                - mean_absolute_error
+                - permutation_importance]
+python-chess
